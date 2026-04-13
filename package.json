@@ -1,0 +1,28 @@
+{
+  "name": "lumen-link",
+  "version": "0.1.0",
+  "description": "Stellar/Soroban streaming payments platform",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "build:contracts": "make build-contract",
+    "build:dashboard": "turbo run build --filter=@lumenlink/dashboard",
+    "build:all": "pnpm build:contracts && pnpm build:dashboard",
+    "dev": "turbo run dev",
+    "dev:dashboard": "turbo run dev --filter=@lumenlink/dashboard",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "test:contracts": "make test-contract",
+    "clean": "turbo run clean",
+    "deploy:contracts": "make deploy-contract"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.0",
+    "typescript": "^5.0.0"
+  },
+  "packageManager": "pnpm@8.6.0",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
